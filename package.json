@@ -1,6 +1,6 @@
 {
   "name": "@stackline/graceful-fs",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "A compatibility-first maintained continuation of graceful-fs with bounded filesystem retries.",
   "license": "ISC",
   "author": "Stackline maintainers",
@@ -92,14 +92,16 @@
   },
   "overrides": {
     "eslint": {
-      "minimatch": "11.0.4"
+      "minimatch": "11.0.18"
     },
     "@eslint/config-array": {
-      "minimatch": "11.0.4"
+      "minimatch": "11.0.18"
     },
     "test-exclude": {
-      "glob": "14.0.3",
-      "minimatch": "11.0.4"
-    }
+      "glob": "14.0.9",
+      "minimatch": "11.0.18"
+    },
+    "glob@>=14.0.0 <15.0.0": "14.0.9",
+    "minimatch@>=11.0.0 <12.0.0": "11.0.18"
   }
 }
